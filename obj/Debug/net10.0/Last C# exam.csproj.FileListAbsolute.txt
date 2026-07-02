@@ -1,0 +1,14 @@
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\bin\Debug\net10.0\Last C# exam.exe
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\bin\Debug\net10.0\Last C# exam.deps.json
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\bin\Debug\net10.0\Last C# exam.runtimeconfig.json
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\bin\Debug\net10.0\Last C# exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\bin\Debug\net10.0\Last C# exam.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.AssemblyInfoInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.AssemblyInfo.cs
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.csproj.CoreCompileInputs.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\refint\Last C# exam.dll
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.pdb
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\Last C# exam.genruntimeconfig.cache
+C:\Users\Sharifov Hojiakbar\Desktop\Last C# exam\obj\Debug\net10.0\ref\Last C# exam.dll
